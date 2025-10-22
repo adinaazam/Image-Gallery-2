@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Image Gallery</title>
+   <!-- ✅ Link to external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Simple Responsive Image Gallery</h1>
+
+  <!-- === Gallery Section === -->
+  <div class="gallery">
+    <div class="image"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800" alt="Nature 1"></div>
+    <div class="image"><img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800" alt="Building 1"></div>
+    <div class="image"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800" alt="Person 1"></div>
+    <div class="image"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Forest"></div>
+    <div class="image"><img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?w=800" alt="Waterfall"></div>
+    <div class="image"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="Building 1"></div>
+  </div>
+
+  <!-- === Lightbox === -->
+  <div id="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+    <button id="prev">&#10094;</button>
+    <button id="next">&#10095;</button>
+  </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
